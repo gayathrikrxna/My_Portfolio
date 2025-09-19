@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Small page-specific tweaks so this works even with the simple styles.css */
+    .about-hero { display:flex; gap:20px; align-items:center; padding:24px 20px; max-width:900px; margin:24px auto; }
+    .avatar { width:140px; height:140px; border-radius:8px; background:#ddd; display:block; flex-shrink:0; }
+    .about-intro h1 { margin:0 0 8px; font-size:24px; }
+    .meta { color:#666; margin-bottom:10px; }
+    .section { max-width:900px; margin:20px auto; padding:0 20px; }
+    .two-col { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    @media (max-width:700px){ .about-hero{ flex-direction:column; text-align:center } .two-col{ grid-template-columns:1fr } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><a href="index.html" style="color:inherit; text-decoration:none;">My Portfolio</a></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / short intro -->
+    <section class="about-hero">
+      <div class="avatar" aria-hidden="true">
+        <!-- Replace with: <img src="images/profile.jpg" alt="Your Name"> -->
+      </div>
+
+      <div class="about-intro">
+        <h1>[Your Name]</h1>
+        <p class="meta">CSE Student • Member at MCYBERNIX • Building practical software solutions</p>
+        <p>
+          I am a Computer Science Engineering student focused on applying strong problem-solving skills
+          and collaborative development to real projects. As an active member of MCYBERNIX, I contribute to
+          software initiatives that solve practical problems and learn hands-on technologies.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section class="section">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Technology (CSE)</strong><br />
+      [Your University Name] — Expected Graduation: [Month Year]</p>
+
+      <h2 style="margin-top:18px;">Experience</h2>
+      <div class="two-col">
+        <div>
+          <h3>MCYBERNIX</h3>
+          <p><em>Team Member / Contributor</em> — [Start Year] – Present</p>
+          <ul>
+            <li>Collaborated on projects involving web tools and practical applications for local clients.</li>
+            <li>Implemented frontend interfaces and assisted with testing & deployment workflows.</li>
+            <li>Participated in design reviews and contributed ideas to product improvements.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Other Projects</h3>
+          <ul>
+            <li>Project A — small e-commerce landing page (HTML/CSS)</li>
+            <li>Project B — responsive portfolio layout</li>
+            <li>Project C — basic blog engine / demo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section">
+      <h2>Skills</h2>
+      <p>Core: HTML, CSS, basic JavaScript</p>
+      <p>Other: Responsive design, UI fundamentals, version control (Git), teamwork & documentation</p>
+    </section>
+
+    <!-- Interests & Goals -->
+    <section class="section">
+      <h2>Interests & Goals</h2>
+      <p>
+        I enjoy creating simple, maintainable interfaces and learning practical tools that help bring ideas to life.
+        My short-term goals are to deepen my understanding of full-stack development, contribute to open-source,
+        and build projects that can help local businesses and creators.
+      </p>
+    </section>
+
+    <!-- Contact quick -->
+    <section class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:example@mail.com">example@mail.com</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a> • GitHub: <a href="#">github.com/yourusername</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Portfolio</p>
+  </footer>
+
+</body>
+</html>
